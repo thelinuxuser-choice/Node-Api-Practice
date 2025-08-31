@@ -1,0 +1,8 @@
+# Node modules
+Book-Api/node_modules/
+
+# Env file inside Book-Api folder
+Book-Api/.env
+
+# Logs
+*.log
